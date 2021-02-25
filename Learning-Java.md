@@ -18,6 +18,7 @@ https://www.w3resource.com/java-exercises/basic/index.php
 |[If you can't sleep, just count sheep!!](https://www.codewars.com/kata/5b077ebdaf15be5c7f000077)|For loop|
 |[Convert boolean values to strings 'Yes' or 'No'](https://www.codewars.com/kata/53369039d7ab3ac506000467)| |
 |[MakeUpperCase](https://www.codewars.com/kata/57a0556c7cb1f31ab3000ad7)|Convert String to upper case|
+|[Number toString](https://www.codewars.com/kata/53934feec44762736c00044b)|Convert a number to a String|
 |[String repeat](https://www.codewars.com/kata/57a0e5c372292dd76d000d7e)|For loop to print String multiple times|
 |[My head is at the wrong end!](https://www.codewars.com/kata/56f699cd9400f5b7d8000b55)|re-order elements in an array|
 |[Reversed Words](https://www.codewars.com/kata/51c8991dee245d7ddf00000e/java)|Array methods - split() and reverse()|
