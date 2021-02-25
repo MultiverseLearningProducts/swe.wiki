@@ -10,4 +10,4 @@ https://www.w3resource.com/java-exercises/basic/index.php
 ## Relevant Kata
 |**Kata name**|**Description**|
 |-------------|---------------|
-|(Grasshopper - Messi Goals)[https://www.codewars.com/kata/55ca77fa094a2af31f00002a/java]|Use variables to find the sum of the goals Messi scored in 3 competitions
+|[Grasshopper - Messi Goals](https://www.codewars.com/kata/55ca77fa094a2af31f00002a/java)|Use variables to find the sum of the goals Messi scored in 3 competitions
