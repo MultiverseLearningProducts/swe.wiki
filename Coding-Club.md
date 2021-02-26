@@ -1,5 +1,22 @@
 ## 26/02/21
 
+### FizzBuzz
+JavaScript version - https://repl.it/talk/share/FizzBuzz/124765
+Java version:
+```java
+for(int n = 1;n < 100;n++) {
+  if (n%5 == 0 && n%3 == 0) {
+    System.out.println("FizzBuzz");
+  } else if (n%5 == 0) {
+    System.out.println("Buzz");
+  } else if (n%3 == 0) {
+    System.out.println("Fizz");
+  } else {
+    System.out.println(n);
+  }
+}
+```
+
 ### Java Starter
 
 ```java
