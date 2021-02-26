@@ -12,7 +12,7 @@ https://www.w3resource.com/java-exercises/basic/index.php
 ### For.. loops and array looping
 |**Kata name**|**Description**|
 |-------------|---------------|
-|[Unfinished Loop - Bug Fixing #1]()|Fix the bug in the loop|
+|[Unfinished Loop - Bug Fixing #1](https://www.codewars.com/kata/55c28f7304e3eaebef0000da)|Fix the bug in the loop|
 |[If you can't sleep, just count sheep!!](https://www.codewars.com/kata/5b077ebdaf15be5c7f000077)|For loop|
 |[String repeat](https://www.codewars.com/kata/57a0e5c372292dd76d000d7e)|For loop to print String multiple times|
 |[My head is at the wrong end!](https://www.codewars.com/kata/56f699cd9400f5b7d8000b55)|re-order elements in an array|
