@@ -29,3 +29,6 @@ for (i = 0; i<animals.length; i++) {
 
 // TODO now try to output the list in reverse order!
 ```
+
+### Relevant Katas
+https://github.com/MultiverseLearningProducts/swe/wiki/Learning-Java#for-loops-and-array-looping
