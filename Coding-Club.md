@@ -27,5 +27,5 @@ for (i = 0; i<animals.length; i++) {
   console.log("Animal name: "+animals[i]);
 }
 
-// output the list in reverse using a for loop
+// TODO now try to output the list in reverse order!
 ```
