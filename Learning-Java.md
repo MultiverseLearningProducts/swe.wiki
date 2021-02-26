@@ -18,7 +18,6 @@ https://www.w3resource.com/java-exercises/basic/index.php
 |[My head is at the wrong end!](https://www.codewars.com/kata/56f699cd9400f5b7d8000b55)|re-order elements in an array|
 |[Sum Arrays](https://www.codewars.com/kata/53dc54212259ed3d4f00071c)|Takes an array of numbers and returns the sum of the numbers|
 |[Sum Mixed Array](https://www.codewars.com/kata/57eaeb9578748ff92a000009)|Given an array of integers as strings and numbers, return the sum of the array values as if all were numbers|
-|[Reversed Words](https://www.codewars.com/kata/51c8991dee245d7ddf00000e/java)|Array methods - split() and reverse()|
 
 ### Other
 |**Kata name**|**Description**|
@@ -30,3 +29,5 @@ https://www.w3resource.com/java-exercises/basic/index.php
 |[Unfinished Loop - Bug Fixing #1]()|Fix the bug in the loop|
 |[Convert boolean values to strings 'Yes' or 'No'](https://www.codewars.com/kata/53369039d7ab3ac506000467)| |
 |[Switch it Up!](https://www.codewars.com/kata/5808dcb8f0ed42ae34000031)|Write a switch statement|
+|[Reversed Words](https://www.codewars.com/kata/51c8991dee245d7ddf00000e/java)|Array methods - split() and reverse()|
+
