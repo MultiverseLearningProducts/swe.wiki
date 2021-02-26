@@ -2,6 +2,7 @@
 
 ### FizzBuzz
 JavaScript version - https://repl.it/talk/share/FizzBuzz/124765
+
 Java version:
 ```java
 for(int n = 1;n < 100;n++) {
