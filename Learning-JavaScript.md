@@ -4,7 +4,7 @@ There is a repeatable pattern you can apply to learn different languages:
 
 BASICS
 1. Learn the *primitives
-2. Understand the operators and comparators
+2. Understand the operators and comparators (+ - / * %) & (> < !== === !>=) (&& ||) 
 3. What are the ways to control flow (switch, if/else, while, for)
 4. What are the native data structures and how do they work (Objects, Arrays, Set, Map)
 
