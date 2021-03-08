@@ -10,4 +10,4 @@
 * assignments and reviewing them formally
 * securing them? access control?
 * multiple choice quizzes
-* customisable
+* coach able to choose which modules / units they use dependent on cohort
