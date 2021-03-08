@@ -4,3 +4,4 @@
 * common icons / layout
 * sources for stock images
 * review process
+* accessibility standards for images/Table of Contents etc
