@@ -9,3 +9,5 @@
 * tone of voice/writing style (first/3rd person etc)
 * assignments and reviewing them formally
 * securing them? access control?
+* multiple choice quizzes
+* customisable
