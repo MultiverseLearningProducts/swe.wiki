@@ -2,10 +2,9 @@
 Unit: Databases
 Topic: Basic SQL Commands
 
-Note: an appendix will be provided with the list of the IFATE standards and each will link to specific topics
+Note: an appendix will be provided with the list of the IFATE standards and each will link to specific topics.
+Note: links to the sample solutions repo will be provided at the start of the module rather than referenced in each topic.
 </pre>
-
-
 
 # Bootcamp -> Databases-> Basic SQL commands
 ## Learning Objectives
