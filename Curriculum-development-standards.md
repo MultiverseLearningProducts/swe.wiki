@@ -14,6 +14,7 @@ This means, coach A's lesson plan could be **customised** dependent on the cohor
 |Activity|An informal activity which is not assessed (may be group or individual)|
 |Assignment|An formal, assessed activity|
 
+For an example, see [Sample Topic](https://github.com/MultiverseLearningProducts/swe/wiki/Module--sample-structure)
 
 # General non-functional requirements
 * icons / pictures must come from non-copyrighted sources (or paid for content)
