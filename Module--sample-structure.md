@@ -1,9 +1,13 @@
+> Note: 
+>  * an appendix at the end of the book will list the IFATE standards and link to specific topics.
+>  * an appendix at the end of the book will link to the sample solutions repo 
+>  * each Topic will have 1 main assignment which will be assessed but may have multiple activities (not assessed)
+>  * each Topic should equate to approx 1/2 day of elapsed time
+
 <pre>Module: Bootcamp (aka Fundamentals)
 Unit: Databases 
 Topic: Basic SQL Commands
 
-Note: an appendix will be provided with the list of the IFATE standards and each will link to specific topics.
-Note: link to sample solutions repo provided at the start of the module.
 </pre>
 
 # Bootcamp -> Databases-> Basic SQL commands
