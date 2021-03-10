@@ -1,4 +1,6 @@
 # Background
+Recent experience teaching Bootcamp showed that it is necessary to adapt learning content dependent on the cohort being taught. 
+
 Idea is to have a 'text' book, broken down into discrete Chapters/Units which the coach can reference/pull into content for a teaching day/week. For example (based on the BootCamp):
 
 <pre>Unit 1 - UML
@@ -9,24 +11,39 @@ Unit 3 - SQL
     -> 1.1 Basic commands
 Unit 4 - ...</pre>
 
-Then, coach A's agenda could be customised dependent on the cohort and generated prior to / during teaching:
+Then, coach A's agenda could be **customised **dependent on the cohort and generated prior to / during teaching:
 
 <pre>Coach A's Bootcamp Agenda
 Week 2 Day 1 -> Unit 3 1.1
 ...
 </pre>
 
+# Definitions
+<pre>Unit contains 1..* Lessons
+Lesson contains 1..* Assignments</pre>
 
-* definition of what is a Lesson
-* units versus days
-* differentiation of lessons for higher/lower abilities
-* common icons / layout
-* sources for stock images
-* review process
-* accessibility standards for images/Table of Contents etc
-* coach notes template
-* tone of voice/writing style (first/3rd person etc)
-* assignments and reviewing them formally
-* securing them? access control?
-* multiple choice quizzes
-* coach able to choose which modules / units they use dependent on cohort
+## Unit
+## Lesson
+A lesson must have:
+* suggested time allocation
+* learning objectives
+* pre-requisites (including materials needed?)
+* link to associated videos
+* a multiple choice quiz to check learning
+* coach notes? (need to decide on format)
+## Assignment
+An assignment must be:
+* differentiated for higher/lower abilities
+* have assessment guidelines 
+* have a link to a sample solution / starter
+* have suggested time allocation
+..
+
+# General non-functional requirements
+* icons / pictures must come from non-copyrighted sources (or paid for content)
+* all content must be accessible to users using screen readers / other visual impairments
+* the Table of Contents must be easy to navigate
+* a consistent tone of voice/writing style must carry through (first/3rd person etc)
+* all content must follow a review/approval process
+* all source content must be secured using 2FA
+* curriculum content access controlled to avoid competitors accessing?
