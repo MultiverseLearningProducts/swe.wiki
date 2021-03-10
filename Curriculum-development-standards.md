@@ -18,13 +18,20 @@ Week 2 Day 1 -> Unit 3 1.1
 ...
 </pre>
 
+Restaurant - need a flow
+
 We can also include Units for programming fundamentals.
 
 # Definitions
 <pre>Unit contains 1..* Lessons
 Lesson contains 1..* Assignments</pre>
 
-## Unit
+## Module
+Introduction to JavaScript
+
+## Unit (self contained)
+Looping
+
 ## Lesson
 A lesson must have:
 * suggested time allocation
