@@ -26,27 +26,22 @@ Topic contains 1..* Assignments</pre>
 ## Modules
 All modules end with a summative assessment.
 
+For complete list see https://docs.google.com/presentation/d/1QxSgtUJy9tuR9-kcHTl2NyA5gIoE99cNV8RMkG2s2ns/edit#slide=id.gbe33387333_0_0
+
 * Bootcamp (rename)
-* Front-end 
+* Designing and Optimising User Interfaces
 * Rest API
-* Deployment
-* Security
+* Going Live! Deployment and Maintenance
+* Web Application Security
 * Introduction to JavaScript
 
-## Topic
-e.g. SQL
+## Topics
+e.g. 
+* SQL (# topics e.g. CRUD/join, each have assignments - I/we/you)
+* OAuth
+* Basic Auth
 
-
-Module typically has multiple lessons
-Primitives
-
-SQL (# topics e.g. CRUD/join, each have assignments - I/we/you)
-OAuth
-Basic Auth
-
-Quiz at the end of each unit
-
-## Lesson (what you personally cover)
+## Lesson
 A lesson must have:
 * contents
 * suggested time allocation
@@ -59,6 +54,10 @@ A lesson must have:
 * a pre-recorded lesson with subtitles/audiotranscript
 
 Question: some of my lessons were small setup tasks e.g. installing node, installing UML plugin to JSCode, do we count these as lessons or something else?
+
+## Lesson Plan (what you personally cover)
+* Timings
+* Which Topics/Assigments
 
 ## Assignment
 An assignment must be:
