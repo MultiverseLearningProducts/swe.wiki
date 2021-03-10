@@ -31,6 +31,9 @@ A lesson must have:
 * link to associated videos
 * a multiple choice quiz to check learning
 * coach notes? (need to decide on format)
+
+Question: some of my lessons were small setup tasks e.g. installing node, installing UML plugin to JSCode, do we count these as lessons or something else?
+
 ## Assignment
 An assignment must be:
 * differentiated for higher/lower abilities
