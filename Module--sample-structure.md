@@ -2,7 +2,7 @@
 # Module X Topics
 
 ## Topic Name
-### Learning Objectives including link to standard
+### Learning Objectives (including link to standard)
 ### Pre-requisites
 ### Content
 ### Assignment(s)
@@ -11,6 +11,6 @@
 ### Extra resources
 
 
-# Daily Lesson Plan
+# Coach specific Daily Lesson Plan
 ## Topics
 ## Timings
