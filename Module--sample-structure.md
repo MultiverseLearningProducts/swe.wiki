@@ -1,9 +1,9 @@
-<pre>Module: Bootcamp
-Unit: Databases
+<pre>Module: Bootcamp (aka Fundamentals)
+Unit: Databases 
 Topic: Basic SQL Commands
 
 Note: an appendix will be provided with the list of the IFATE standards and each will link to specific topics.
-Note: links to the sample solutions repo will be provided at the start of the module rather than referenced in each topic.
+Note: link to sample solutions repo provided at the start of the module.
 </pre>
 
 # Bootcamp -> Databases-> Basic SQL commands
@@ -35,7 +35,7 @@ The Data Types for SQLite are as follows:
 
 The SQL command to create the above table would be:
 ```sql
-CREATE TABLE COMPANIES(id INTEGER PRIMARY KEY, 
+CREATE TABLE COMPANIES(id INTEGER, 
                           name TEXT, 
                           location TEXT,
                           numEmployees INTEGER);
@@ -75,6 +75,8 @@ Imagine we write some code to create instances of these classes with real restau
 
 ### Assignment extension tasks
 Research the different between a PRIMARY KEY and a column marked as UNIQUE.
+
+Research how you would modify a table structure after it has been created.
 
 Research other types of database such as NoSQL database. How do they differ from relational databases?
 
