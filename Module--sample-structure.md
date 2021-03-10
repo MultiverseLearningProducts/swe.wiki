@@ -79,6 +79,18 @@ Imagine we write some code to create instances of these classes with real restau
      * Use the WHERE clause to filter results  
   2. Share your repl with your coach on Slack so they can provide feedback
 
+You should also be aware of 2 SQLite specific SQL statements which will help you.
+
+The `PRAGMA` command describes a table by listing its columns and indicating which column is the primary key.
+```sql
+PRAGMA table_info(CUSTOMERS);
+``` 
+
+The following command lists all the tables in the database:
+```sql
+SELECT name FROM sqlite_master WHERE type='table'
+```
+
 ### Assignment extension tasks
 Research the different between a PRIMARY KEY and a column marked as UNIQUE.
 
