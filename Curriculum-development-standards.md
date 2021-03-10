@@ -27,13 +27,51 @@ We can also include Units for programming fundamentals.
 Lesson contains 1..* Assignments</pre>
 
 ## Module
+All modules end with a summative assessment
+
+* Bootcamp
+* Rest API
+* Security
+* Deployment
+* Introduction to JS ??
+
 Introduction to JavaScript
 
-## Unit (self contained)
-Looping
+## Topic
+* Introduction to JavaScript
+* Introduction to CSS
+* Introduction to HTML?
+* JavaScript Objects 
+* Test driven development
+* JSDoc
+* SQL
+* ORM
+* UML
+* OOP
+* Responsive UI (CSS media)
+* DOM
+* JS Events
+* Frameworks 
+* Accessibility
+* System testing
+* Async
+* Rest APIs
+  * Intro
+  * Securing (server side validation)
 
-## Lesson
+
+Module typically has multiple lessons
+Primitives
+
+SQL (# topics e.g. CRUD/join, each have assignments - I/we/you)
+OAuth
+Basic Auth
+
+Quiz at the end of each unit
+
+## Lesson (what you personally cover)
 A lesson must have:
+* contents
 * suggested time allocation
 * learning objectives
 * pre-requisites (including materials needed?)
