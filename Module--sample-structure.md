@@ -1,16 +1,88 @@
+<pre>Module: Bootcamp
+Unit: Databases
+Topic: Basic SQL Commands
 
-# Module X Topics
-
-## Topic Name
-### Learning Objectives (including link to standard)
-### Pre-requisites
-### Content
-### Assignment(s)
-#### Assessment criteria
-### Coach notes (including timings)
-### Extra resources
+Note: an appendix will be provided with the list of the IFATE standards and each will link to specific topics
+</pre>
 
 
-# Coach specific Daily Lesson Plan
-## Topics
-## Timings
+
+# Bootcamp -> Databases-> Basic SQL commands
+## Learning Objectives
+Understand how to construct and execute SQL statements to create, read, update and delete data held in a relational database.
+## Pre-requisites
+Sign up for a (free) [Repl](https://repl.it/~) account
+## Lesson
+A Relational Database Management System (RDBMS) refers to a database that stores data using rows and columns. Structured Query Language (SQL) is used to create, read, update, and delete data in RDMSs. 
+
+Relational Databases stores data in tables. Here is an example table called COMPANIES, which stores data about software companies:
+
+|**Id**|**Company**|**Location**|**Number of employees**|
+|------|-----------|------------|-----------------------|
+|1|Google|Mountain View|135000|
+|2|Apple|Cupertino|147000|
+
+Tables are made up of columns, each which have a specific Data Type. 
+
+The Data Types for SQLite are as follows:
+
+|Data type|Description|
+|---------|-----------|
+|NULL|The value is a NULL value|
+|INTEGER|The value is a signed integer|
+|REAL|The value is a floating point value|
+|TEXT|The value is a text string|
+|BLOB|The value is a blob of data|
+
+The SQL command to create the above table would be:
+```sql
+CREATE TABLE COMPANIES(id INTEGER PRIMARY KEY, 
+                          name TEXT, 
+                          location TEXT,
+                          numEmployees INTEGER);
+```
+
+It's important to note that the syntax for creating tables and naming of data types does vary slightly between different database vendors. 
+
+A column (or set of columns) marked as a **PRIMARY KEY** is a column (or set of columns) that has to be unique i.e. you cannot insert rows with the same value in this column/s and cannot be null. It is good practice to have a PRIMARY KEY on each table. The syntax for adding a PRIMARY KEY is as follows:
+
+```sql
+CREATE TABLE COMPANIES(id INTEGER PRIMARY KEY, 
+                          name TEXT, 
+                          location TEXT,
+                          numEmployees INTEGER);
+```
+Here, we are specifying that the `id` column is the PRIMARY KEY i.e. has to have unique values.
+
+An alternative to creating your own unique identifier to populate an `id` column is to use an AUTO INCREMENTing number. SQL provides [a way to to do this](https://www.w3schools.com/sql/sql_autoincrement.asp).
+
+**Activity** - Work through the [W3Schools SQL Tutorial](https://www.w3schools.com/sql/sql_syntax.asp) up to and including the 'SQL Delete' lesson. This tutorial will enable you to understand how to create, read, update and delete (CRUD) data to / from a SQL database. Once you are comfortable with this syntax, move on to look at how to [create a table](https://www.w3schools.com/sql/sql_create_table.asp) & [drop a table](https://www.w3schools.com/sql/sql_drop_table.asp).
+
+## Assignment
+Here is a class diagram representing a model for a restaurant ordering app. 
+
+![restaurantClassDiagram](https://user-images.githubusercontent.com/1316724/105141638-5d11d500-5af1-11eb-98ee-d177df9c5894.png)
+
+Imagine we write some code to create instances of these classes with real restaurant and menu data. The problem is all the data is lost when your app stops. The data that makes the app persists only in memory, so when the process dies, so does the data. Your challenge in this assignment is to provide a persistent way of storing this data.
+
+  1. Using a `SQLite` Repl, compose the SQL queries to do the following:
+     * Implement the Restaurants, Menus and MenuItems tables - make the id of each a PRIMARY KEY (this has to be unique) and make this AUTO INCREMENTing
+     * Insert rows into each table using "INSERT"
+     * Read back your row data using "SELECT"
+     * Update your rows using "UPDATE"
+     * Delete your rows using "DELETE"
+     * Use the WHERE clause to filter results  
+  2. Share your repl with your coach on Slack so they can provide feedback
+
+### Assignment extension tasks
+Research the different between a PRIMARY KEY and a column marked as UNIQUE.
+
+Research other types of database such as NoSQL database. How do they differ from relational databases?
+
+
+## Test your knowledge
+Try out [this quiz](https://www.w3schools.com/quiztest/quiztest.asp?qtest=SQL)
+
+## Additional resources
+
+
