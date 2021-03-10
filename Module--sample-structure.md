@@ -21,6 +21,8 @@ Relational Databases stores data in tables. Here is an example table called COMP
 |1|Google|Mountain View|135000|
 |2|Apple|Cupertino|147000|
 
+**Activity** - in the 'chat' function, post the names of relational database you have heard of or used
+
 Tables are made up of columns, each which have a specific Data Type. 
 
 The Data Types for SQLite are as follows:
@@ -85,5 +87,5 @@ Research other types of database such as NoSQL database. How do they differ from
 Try out [this quiz](https://www.w3schools.com/quiztest/quiztest.asp?qtest=SQL)
 
 ## Additional resources
-
+[NoSQL versus SQL databases](https://www.mongodb.com/nosql-explained/nosql-vs-sql)
 
