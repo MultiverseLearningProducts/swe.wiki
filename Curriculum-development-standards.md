@@ -1,7 +1,7 @@
 # Background
 Recent experience teaching Bootcamp showed that it is necessary to adapt learning content dependent on the cohort being taught. 
 
-Idea is to have a 'text' book, broken down into discrete Chapters/Units which the coach can reference/pull into content for a teaching day/week. For example (based on the BootCamp):
+Idea is to have a 'text' book, broken down into discrete Chapters/Units which the coach can reference/pull into content for a teaching day/week. For example (based on the BootCamp & in no particular order):
 
 <pre>Unit 1 - UML
     -> 1.1 Sequence diagrams
@@ -18,6 +18,8 @@ Week 2 Day 1 -> Unit 3 1.1
 ...
 </pre>
 
+We can also include Units for programming fundamentals.
+
 # Definitions
 <pre>Unit contains 1..* Lessons
 Lesson contains 1..* Assignments</pre>
@@ -28,9 +30,11 @@ A lesson must have:
 * suggested time allocation
 * learning objectives
 * pre-requisites (including materials needed?)
-* link to associated videos
+* link to associated videos to help reinforce learning (multi-sensory teaching)
+* summary / key vocabulary / cheat sheet?
 * a multiple choice quiz to check learning
 * coach notes? (need to decide on format)
+* a pre-recorded lesson with subtitles/audiotranscript
 
 Question: some of my lessons were small setup tasks e.g. installing node, installing UML plugin to JSCode, do we count these as lessons or something else?
 
