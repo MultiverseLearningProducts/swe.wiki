@@ -57,7 +57,4 @@ Share your Repl with your coach via Slack.
 Research the different types of SQL JOIN function there are.
 
 
-## Test your knowledge
-Try out [this quiz](https://www.w3schools.com/quiztest/quiztest.asp?qtest=SQL)
-
 ## Additional resources
