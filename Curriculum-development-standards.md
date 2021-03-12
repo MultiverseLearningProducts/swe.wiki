@@ -8,15 +8,13 @@ This means, coach A's lesson plan could be **customised** dependent on the cohor
 # Definitions
 |**Keyword**|**Definition**|
 |-----------|--------------|
-|Module|e.g. 'Bootcamp', 'Going Live! Deployment and Maintenance'. All modules end with a summative assessment|
+|Module|e.g. 'Bootcamp', 'Going Live! Deployment and Maintenance'. All modules end with a summative assessment eg. [SQL quiz](https://www.w3schools.com/quiztest/quiztest.asp?qtest=SQL)|
 |Unit|A grouping of topics eg. Databases|
 |Topic|A discrete set of learning content which equates to approx 1/2 day of teaching e.g. Basic SQL Commands|
-|Activity|An informal activity which is not assessed (may be group or individual)|
 |Assignment|A formal, assessed activity|
 
 For an example, see [Sample Topic](https://github.com/MultiverseLearningProducts/swe/wiki/Basic-SQL-Commands)
 
-Each module will have a "Test your knowledge" section eg. [SQL quiz](https://www.w3schools.com/quiztest/quiztest.asp?qtest=SQL)
 
 # General non-functional requirements
 * icons / pictures must come from non-copyrighted sources (or paid for content)
