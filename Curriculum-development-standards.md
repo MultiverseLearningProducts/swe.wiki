@@ -16,7 +16,7 @@ This means, coach A's lesson plan could be **customised** dependent on the cohor
 
 For an example, see [Sample Topic](https://github.com/MultiverseLearningProducts/swe/wiki/Module--sample-structure)
 
-Each module will have a "Test your knowledge" section.
+Each module will have a "Test your knowledge" section eg. [SQL quiz](https://www.w3schools.com/quiztest/quiztest.asp?qtest=SQL)
 
 # General non-functional requirements
 * icons / pictures must come from non-copyrighted sources (or paid for content)
