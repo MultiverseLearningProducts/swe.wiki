@@ -1,13 +1,15 @@
 <pre>Module: Bootcamp (aka Fundamentals)
 Unit: Databases 
 Topic: SQL Joins
-
 </pre>
 
 # Bootcamp -> Databases-> SQL Joins
 
 ## Learning Objectives
 * Relate data across tables using the SQL Join command and Foreign Keys
+
+## Pre-requisites
+Familiarity with Basic SQL Commands
 
 ## Lesson
 It is great to be able to save a restaurant in our database. However our data model requires our restaurants to also have menus associated with them. A restaurant might have many menus; for example a main menu, a set menu, a wine menu (wine list) and best of all the dessert menu! How can we store one or more menu items on the restaurant? We could make a new field on the restaurant table called 'menu'. But what would we do if we wanted to add a 2nd menu 'menu2'? And a third 'menu3'?
