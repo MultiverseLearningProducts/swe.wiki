@@ -49,8 +49,11 @@ Write some JOIN statements that do the following:
 * SELECT all the restaurants with a count of the number of menus each restaurant has
 * SELECT all the menus, with the total cost of all the menu items summed, and have the list in descending order (most expensive first)
 
+Share your Repl with your coach via Slack.
+
 ### Assignment extension tasks
-Explore the SQL documentation for the `SUM`, `COUNT` and `GROUP BY` aggregate functions
+Research the different types of SQL JOIN function there are.
+
 
 ## Test your knowledge
 Try out [this quiz](https://www.w3schools.com/quiztest/quiztest.asp?qtest=SQL)
