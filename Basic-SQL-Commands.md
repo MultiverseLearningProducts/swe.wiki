@@ -18,6 +18,8 @@ Sign up for a (free) [Repl](https://repl.it/~) account
 ## Lesson
 A Relational Database Management System (RDBMS) refers to a database that stores data using rows and columns. Structured Query Language (SQL) is used to create, read, update, and delete data in RDMSs. 
 
+!(https://docs.google.com/presentation/d/e/2PACX-1vQpmJ3NMHXf3v-uh4nT3O0keOjivstLweqSi7ZUbhvdFI1M6o4b2cDSFKFdz5YfakbewFyNjIdbrmBI/embed)
+
 Relational Databases stores data in tables. Here is an example table called COMPANIES, which stores data about software companies:
 
 |**Id**|**Company**|**Location**|**Number of employees**|
@@ -92,12 +94,9 @@ SELECT name FROM sqlite_master WHERE type='table'
 ```
 
 ### Assignment extension tasks
-Research the different between a PRIMARY KEY and a column marked as UNIQUE.
+Explore the SQL documentation for the `SUM`, `COUNT` and `GROUP BY` aggregate functions
 
-Research how you would modify a table structure after it has been created.
-
-Research other types of database such as NoSQL database. How do they differ from relational databases?
-
+Research how you would modify a table's structure after it has been created.
 
 ## Test your knowledge
 Try out [this quiz](https://www.w3schools.com/quiztest/quiztest.asp?qtest=SQL)
