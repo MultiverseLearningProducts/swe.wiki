@@ -10,7 +10,7 @@ This means, coach A's lesson plan could be **customised** dependent on the cohor
 |-----------|--------------|
 |Module|e.g. 'Bootcamp', 'Going Live! Deployment and Maintenance'. All modules end with a summative assessment eg. [SQL quiz](https://www.w3schools.com/quiztest/quiztest.asp?qtest=SQL)|
 |Unit|A grouping of topics eg. Databases|
-|Topic|A stand-alone set of learning content which equates to approx 1/2 day of teaching e.g. Basic SQL Commands|
+|Topic|A stand-alone set of learning content which equates to approx 1/2 day of teaching e.g. Basic SQL Commands which has an assignment|
 |Assignment|A formal, assessed activity|
 
 # Topic headings
