@@ -9,10 +9,10 @@ This means, coach A's lesson plan could be **customised** dependent on the cohor
 |**Keyword**|**Definition**|
 |-----------|--------------|
 |Module|e.g. 'Bootcamp', 'Going Live! Deployment and Maintenance'. All modules end with a summative assessment|
-|Unit|A grouping of topics eg. Database|
-|Topic|A discrete set of related learning content which equates to 1/2-1 day of teaching e.g. SQL|
+|Unit|A grouping of topics eg. Databases|
+|Topic|A discrete set of learning content which equates to approx 1/2 day of teaching e.g. Basic SQL Commands|
 |Activity|An informal activity which is not assessed (may be group or individual)|
-|Assignment|An formal, assessed activity|
+|Assignment|A formal, assessed activity|
 
 For an example, see [Sample Topic](https://github.com/MultiverseLearningProducts/swe/wiki/Module--sample-structure)
 
