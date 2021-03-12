@@ -21,7 +21,8 @@ This means, coach A's lesson plan could be **customised** dependent on the cohor
 ### Assignment extension tasks
 ## Additional resources
 
-For an example, see [Sample Topic](https://github.com/MultiverseLearningProducts/swe/wiki/Basic-SQL-Commands)
+# Example of a Topic
+See [Sample Topic](https://github.com/MultiverseLearningProducts/swe/wiki/Basic-SQL-Commands)
 
 
 # General non-functional requirements
