@@ -10,8 +10,16 @@ This means, coach A's lesson plan could be **customised** dependent on the cohor
 |-----------|--------------|
 |Module|e.g. 'Bootcamp', 'Going Live! Deployment and Maintenance'. All modules end with a summative assessment eg. [SQL quiz](https://www.w3schools.com/quiztest/quiztest.asp?qtest=SQL)|
 |Unit|A grouping of topics eg. Databases|
-|Topic|A discrete set of learning content which equates to approx 1/2 day of teaching e.g. Basic SQL Commands|
+|Topic|A stand-alone set of learning content which equates to approx 1/2 day of teaching e.g. Basic SQL Commands|
 |Assignment|A formal, assessed activity|
+
+# Topic headings
+## Learning Objectives
+## Pre-requisites
+## Lesson
+## Assignment
+### Assignment extension tasks
+## Additional resources
 
 For an example, see [Sample Topic](https://github.com/MultiverseLearningProducts/swe/wiki/Basic-SQL-Commands)
 
@@ -23,4 +31,4 @@ For an example, see [Sample Topic](https://github.com/MultiverseLearningProducts
 * a consistent tone of voice/writing style must carry through (first/3rd person etc)
 * all content must follow a review/approval process
 * all source content must be secured using 2FA
-* curriculum content access controlled to avoid competitors accessing?
+* curriculum access controlled to avoid competitors accessing??
