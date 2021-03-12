@@ -98,9 +98,6 @@ Explore the SQL documentation for the `SUM`, `COUNT` and `GROUP BY` aggregate fu
 
 Research how you would modify a table's structure after it has been created.
 
-## Test your knowledge
-Try out [this quiz](https://www.w3schools.com/quiztest/quiztest.asp?qtest=SQL)
-
 ## Additional resources
 [NoSQL versus SQL databases](https://www.mongodb.com/nosql-explained/nosql-vs-sql)
 
