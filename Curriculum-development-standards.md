@@ -14,7 +14,7 @@ This means, coach A's lesson plan could be **customised** dependent on the cohor
 |Activity|An informal activity which is not assessed (may be group or individual)|
 |Assignment|A formal, assessed activity|
 
-For an example, see [Sample Topic](https://github.com/MultiverseLearningProducts/swe/wiki/Module--sample-structure)
+For an example, see [Sample Topic](https://github.com/MultiverseLearningProducts/swe/wiki/Basic-SQL-Commands)
 
 Each module will have a "Test your knowledge" section eg. [SQL quiz](https://www.w3schools.com/quiztest/quiztest.asp?qtest=SQL)
 
