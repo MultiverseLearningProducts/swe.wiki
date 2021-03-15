@@ -18,7 +18,7 @@ This means, coach A's lesson plan could be **customised** dependent on the cohor
 ## Pre-requisites
 ## Lesson
 ## Assignment
-### Assignment extension tasks
+### Assignment extension 
 ## Additional resources
 
 # Example of a Topic
