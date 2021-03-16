@@ -24,6 +24,21 @@ This means, coach A's lesson plan could be **customised** dependent on the cohor
 # Example of a Topic
 See [Sample Topic](https://github.com/MultiverseLearningProducts/swe/wiki/Basic-SQL-Commands)
 
+# Style
+* Use 'we' rather than 'I'
+* spelling program (US style)
+
+# Accessibility
+* contrast ratios
+* emphasis versus bold
+* use ordered lists where order is important
+* Keep sentences and paragraphs short. Aim for around 25 words or less per sentence.
+* All images must have alt tags as per https://webaim.org/techniques/alttext/
+* Do not rely on color as a navigational tool or as the sole way to differentiate items
+* Images should include Alt text
+* Do not use images containing text as it’s not possible to resize the text in the image and screen readers cannot read text which is part of an image
+* Videos must have captioning
+
 
 # General non-functional requirements
 * icons / pictures must come from non-copyrighted sources (or paid for content)
